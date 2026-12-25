@@ -1,5 +1,5 @@
 {
-  "name": "eco-retail-workflow-engine",
+  "name": "@eco/retail-workflow-engine",
   "version": "1.0.0",
   "private": true,
   "type": "module",
